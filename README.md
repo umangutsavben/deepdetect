@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DIP Detector
 
 A full-stack project to detect whether an uploaded image or video is real or AI-generated (deepfake).
@@ -42,3 +43,6 @@ Training
 Notes
 - Models saved under /models
 - Database: backend/dip_detector.db (SQLite)
+=======
+# deepdetect
+>>>>>>> 549e27cf7e2863b2d50f7bc8e5e951b960dcc6fe
